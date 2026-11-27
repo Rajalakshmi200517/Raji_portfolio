@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of V. Rajalakshmi, Computer Science and Engineering student specializing in AI and ML.">
+    <title>V. Rajalakshmi | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">R<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle navigation" aria-expanded="false">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="intro-label">
+                        <span class="status-dot"></span>
+                        Hello, welcome to my portfolio
+                    </p>
+
+                    <h1>Hi, I'm <span>V. Rajalakshmi</span></h1>
+
+                    <h2>Aspiring Software Developer</h2>
+
+                    <p class="hero-description">
+                        Final-year Computer Science and Engineering student
+                        specializing in Artificial Intelligence and Machine
+                        Learning. Passionate about building practical
+                        technology solutions and continuously learning
+                        new skills.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+
+                        <a href="assets/resume.pdf"
+                           class="btn btn-outline" target="_blank"
+                           rel="noopener">
+                            View Resume
+                            <i data-lucide="file-text"></i>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/rajalakshmi170605"
+                           target="_blank" rel="noopener"
+                           aria-label="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/rajalakshmi-v-88247a312/"
+                           target="_blank" rel="noopener"
+                           aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+
+                        <a href="mailto:lavanyaraji056@gmail.com"
+                           aria-label="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-glow"></div>
+                    <div class="profile-frame">
+                        <img src="assets/profile.jpg"
+                             alt="Profile photo of V. Rajalakshmi"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                        <div class="photo-placeholder">
+                            <i data-lucide="user-round"></i>
+                            <span>Add your photo</span>
+                        </div>
+                    </div>
+                    <div class="floating-tag">
+                        <i data-lucide="code-2"></i>
+                        <span>Learning & Building</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i data-lucide="user-round"></i>
+                    </div>
+
+                    <div>
+                        <h3>Aspiring Developer & Technology Enthusiast</h3>
+                        <p>
+                            I am V. Rajalakshmi, a final-year Computer Science
+                            and Engineering student specializing in Artificial
+                            Intelligence and Machine Learning at Sri Sairam
+                            Engineering College. I have an interest in software
+                            development, programming, databases and emerging
+                            technologies. I enjoy learning new concepts,
+                            solving problems and applying my knowledge to
+                            practical projects. My goal is to begin my career
+                            in the software industry and contribute to
+                            meaningful technology solutions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">WHAT I WORK WITH</p>
+                    <h2>My <span>Skills</span></h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <i data-lucide="code-2"></i>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>Java</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <i data-lucide="monitor"></i>
+                        <h3>Web Technologies</h3>
+                        <div class="skill-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <i data-lucide="database"></i>
+                        <h3>Databases</h3>
+                        <div class="skill-tags">
+                            <span>SQL</span>
+                            <span>MySQL</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <i data-lucide="git-branch"></i>
+                        <h3>Tools & Version Control</h3>
+                        <div class="skill-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>VS Code</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <i data-lucide="brain"></i>
+                        <h3>Areas of Interest</h3>
+                        <div class="skill-tags">
+                            <span>Artificial Intelligence</span>
+                            <span>Machine Learning</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">WHAT I'VE WORKED ON</p>
+                    <h2>Featured <span>Project</span></h2>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-visual">
+                        <div class="project-symbol">
+                            <i data-lucide="drone"></i>
+                        </div>
+                        <span>Healthcare Technology</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p class="project-category">WEB-BASED PROJECT</p>
+
+                        <h3>
+                            Drone-Based Medicine Delivery System to
+                            Enhance Medical Accessibility
+                        </h3>
+
+                        <p>
+                            MediFliers is a web-based healthcare logistics
+                            platform designed to connect hospitals and
+                            verified drone operators for emergency medicine
+                            delivery. It focuses on smart drone matching,
+                            medicine request coordination and delivery
+                            status visibility.
+                        </p>
+
+                        <div class="project-features">
+                            <span>Smart Matching</span>
+                            <span>Live Coordination</span>
+                            <span>Role-based Access</span>
+                        </div>
+
+                        <a href="https://website-five-ebon-28.vercel.app/"
+                           class="project-link" target="_blank" rel="noopener">
+                            Visit Live Project
+                            <i data-lucide="external-link"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="section section-alt" id="achievements">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">MY MILESTONES</p>
+                    <h2>Achievements & <span>Recognition</span></h2>
+                </div>
+
+                <div class="achievement-grid">
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i data-lucide="award"></i>
+                        </div>
+
+                        <p class="achievement-label">PATENT</p>
+                        <h3>Published Patent Application</h3>
+
+                        <p>
+                            Drone-Based Medicine Delivery System to
+                            Enhance Medical Accessibility.
+                        </p>
+
+                        <div class="application-number">
+                            <span>Application Number</span>
+                            <strong>202541114812 A</strong>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i data-lucide="presentation"></i>
+                        </div>
+
+                        <p class="achievement-label">CONFERENCE</p>
+                        <h3>IEEE International Conference</h3>
+
+                        <p>
+                            Presented research work on the Drone-Based
+                            Medicine Delivery System at AI-SIIS 2026,
+                            Hyderabad.
+                        </p>
+
+                        <div class="application-number">
+                            <span>Research Paper Status</span>
+                            <strong>Awaiting publication</strong>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
+                    <h2>My <span>Education</span></h2>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+
+                    <div>
+                        <p class="education-year">GRADUATING IN 2027</p>
+                        <h3>Sri Sairam Engineering College</h3>
+                        <p>
+                            Bachelor of Engineering / Technology in
+                            Computer Science and Engineering
+                            (Artificial Intelligence and Machine Learning)
+                        </p>
+                        <span class="education-status">Final-year Student</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">LET'S CONNECT</p>
+                    <h2>Get In <span>Touch</span></h2>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Have an opportunity or want to connect?</h3>
+                    <p>
+                        I'm interested in software development opportunities,
+                        internships and connecting with people in technology.
+                        Feel free to reach out!
+                    </p>
+
+                    <a href="mailto:lavanyaraji056@gmail.com"
+                       class="btn btn-primary">
+                        <i data-lucide="mail"></i>
+                        Contact Me
+                    </a>
+
+                    <div class="contact-details">
+                        <a href="mailto:lavanyaraji056@gmail.com">
+                            <i data-lucide="mail"></i>
+                            lavanyaraji056@gmail.com
+                        </a>
+
+                        <a href="https://github.com/rajalakshmi170605"
+                           target="_blank" rel="noopener">
+                            <i data-lucide="github"></i>
+                            GitHub Profile
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/rajalakshmi-v-88247a312/"
+                           target="_blank" rel="noopener">
+                            <i data-lucide="linkedin"></i>
+                            LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <strong>V. Rajalakshmi</strong></p>
+            <p>© <span id="year"></span> All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
